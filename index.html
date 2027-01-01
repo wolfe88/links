@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Games & Things</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f7f5;
+      --surface: #fff;
+      --text: #242424;
+      --muted: #777;
+      --line: #e8e7e2;
+      --accent: #425d4b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 48px 20px 72px;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main { width: min(760px, 100%); margin: 0 auto; }
+    header { margin-bottom: 36px; }
+    h1 { margin: 0 0 6px; font-size: clamp(2rem, 6vw, 2.8rem); letter-spacing: -0.06em; }
+    header p { margin: 0; color: var(--muted); }
+    section { margin: 30px 0; }
+    h2 {
+      margin: 0 0 12px;
+      font-size: .78rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    ul { list-style: none; margin: 0; padding: 0; }
+    li {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 11px 14px;
+      margin: 5px 0;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      background: var(--surface);
+    }
+    a { color: var(--text); text-decoration: none; font-weight: 550; }
+    a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+    .note { color: var(--muted); font-size: .88rem; text-align: right; }
+    .no-link { color: var(--text); font-weight: 550; }
+    footer { margin-top: 42px; color: var(--muted); font-size: .82rem; }
+    @media (max-width: 520px) {
+      body { padding: 32px 14px 56px; }
+      li { display: block; }
+      .note { display: block; margin-top: 2px; text-align: left; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Games & Things</h1>
+    <p>A small collection of games and useful little websites.</p>
+  </header>
+
+  <section>
+    <h2>Faves</h2>
+    <ul>
+      <li><a href="https://github.com/aukspot/dles" target="_blank" rel="noopener noreferrer">DLES</a><span class="note">800+ free daily web games</span></li>
+      <li><a href="https://dp2702.github.io/AlarmClock/" target="_blank" rel="noopener noreferrer">Alarm Clock</a><span class="note">Create repeating alarms at 8-minute intervals</span></li>
+      <li><a href="https://wolfe88.github.io/garbo_chess/" target="_blank" rel="noopener noreferrer">Garbo Chess</a><span class="note">Play against a bot or locally with 2 players</span></li>
+      <li><a href="https://dp2702.github.io/ShiftReader/" target="_blank" rel="noopener noreferrer">Shift Reader</a><span class="note">Alarms and favorites</span></li>
+      <li><a href="https://wolfe88.github.io/monkeygg2.github.io/" target="_blank" rel="noopener noreferrer">Flash Games</a><span class="note">Click “click here if cloak isn't working” to get in</span></li>
+      <li><a href="https://wolfe88.github.io/radioaxar/" target="_blank" rel="noopener noreferrer">Radio Axar</a><span class="note">Worldwide radio; use “Check stations” to filter working ones</span></li>
+      <li><a href="https://dp2702.github.io/worldQuiz/" target="_blank" rel="noopener noreferrer">World Countries Quiz</a></li>
+      <li><a href="https://www.borjamorales.com/3d-piano-player/" target="_blank" rel="noopener noreferrer">3D Piano Player</a><span class="note">Piano with keyboard controls</span></li>
+      <li><a href="https://shreyagarwal13.github.io/typing-speed-test/" target="_blank" rel="noopener noreferrer">Typing Speed Test</a><span class="note">Nerd.</span></li>
+      <li><a href="https://estimania.app/" target="_blank" rel="noopener noreferrer">Estimania</a><span class="note">Daily estimation game</span></li>
+      <li><a href="https://cartoonguesser.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Cartoon Guesser</a><span class="note">Guess animated characters</span></li>
+      <li><a href="https://www.padlockgame.net/" target="_blank" rel="noopener noreferrer">PADLOCK</a><span class="note">Number puzzle games</span></li>
+      <li><a href="https://muhashi.com/aita-guesser/" target="_blank" rel="noopener noreferrer">AITA Guesser</a><span class="note">Guess whether the Reddit poster is the asshole</span></li>
+      <li><a href="https://langle.uk/" target="_blank" rel="noopener noreferrer">Langle</a><span class="note">Daily language guessing game</span></li>
+      <li><span class="no-link">Bridges Daily Max</span><span class="note">3 free Hashi puzzles every day · link not provided</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Fun</h2>
+    <ul>
+      <li><a href="https://coindle.muhashi.com/" target="_blank" rel="noopener noreferrer">Coindle</a><span class="note">Guess as many coin flips in a row</span></li>
+      <li><a href="https://www.hankgreen.com/fourbythree/" target="_blank" rel="noopener noreferrer">4 × 3</a><span class="note">By Hank Green · looks fun</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Mehs</h2>
+    <ul>
+      <li><a href="https://www.hexcodle.com/" target="_blank" rel="noopener noreferrer">Hexcodle</a><span class="note">Daily hexcode guessing</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Not tried</h2>
+    <ul>
+      <li><a href="https://guesstheaudio.com/" target="_blank" rel="noopener noreferrer">GuessTheAudio</a><span class="note">Daily music guessing puzzle</span></li>
+      <li><a href="https://meloguessr.com/" target="_blank" rel="noopener noreferrer">MeloGuessr</a><span class="note">Interactive music game</span></li>
+      <li><a href="https://housle.house/" target="_blank" rel="noopener noreferrer">Housle</a></li>
+      <li><a href="https://www.hidden-mirrors.com/tutorial" target="_blank" rel="noopener noreferrer">Hidden Mirrors</a></li>
+      <li><a href="https://www.faroutquiz.com/" target="_blank" rel="noopener noreferrer">Far Out Quiz</a></li>
+      <li><a href="https://pell.achromath.com/" target="_blank" rel="noopener noreferrer">Pell</a></li>
+      <li><a href="https://playpivots.com/" target="_blank" rel="noopener noreferrer">Pivots</a></li>
+      <li><a href="https://tally-game.com/" target="_blank" rel="noopener noreferrer">Tally</a><span class="note">Daily numbers puzzle</span></li>
+      <li><a href="https://sumplete.com/" target="_blank" rel="noopener noreferrer">Sumplete</a><span class="note">Daily number logic puzzle</span></li>
+      <li><a href="https://www.timdle.com/math" target="_blank" rel="noopener noreferrer">Timdle Math</a><span class="note">Daily math sorting puzzle</span></li>
+      <li><a href="https://www.quolture.com/" target="_blank" rel="noopener noreferrer">Quolture</a><span class="note">Movie and TV quote game</span></li>
+      <li><a href="https://flashpoptiles.com/en-US" target="_blank" rel="noopener noreferrer">FlashPopTiles</a><span class="note">Connect tiles and reveal patterns</span></li>
+      <li><a href="https://truncate.town/" target="_blank" rel="noopener noreferrer">Truncate</a><span class="note">Word-based strategy game</span></li>
+      <li><a href="https://verticle.netlify.app/" target="_blank" rel="noopener noreferrer">Verticle</a><span class="note">Wordle, but everything is normal</span></li>
+      <li><a href="https://bennw.github.io/werdel/#daily" target="_blank" rel="noopener noreferrer">Werdel</a><span class="note">Guess the IPA word</span></li>
+      <li><a href="https://malthesers.github.io/soulsborndle/" target="_blank" rel="noopener noreferrer">Soulsborndle</a></li>
+      <li><a href="https://www.tf2dle.com/" target="_blank" rel="noopener noreferrer">TF2DLE</a><span class="note">Wordle-like game for TF2</span></li>
+      <li><a href="https://archiguesser.com/" target="_blank" rel="noopener noreferrer">ArchiGuesser</a></li>
+      <li><a href="https://pkyu.github.io/coastle/" target="_blank" rel="noopener noreferrer">Coastle</a><span class="note">Guess any coaster</span></li>
+      <li><a href="https://www.talldle.com/" target="_blank" rel="noopener noreferrer">Talldle</a></li>
+      <li><a href="https://picsey.io/" target="_blank" rel="noopener noreferrer">Picsey</a></li>
+      <li><a href="https://www.alphalockgame.net/" target="_blank" rel="noopener noreferrer">ALPHALOCK</a><span class="note">Letter puzzle</span></li>
+      <li><a href="https://simenmh.com/boggdle/" target="_blank" rel="noopener noreferrer">Boggdle</a></li>
+      <li><a href="https://wordnerd.co/23words/" target="_blank" rel="noopener noreferrer">23</a></li>
+      <li><a href="https://clickword.org/" target="_blank" rel="noopener noreferrer">ClickWord</a></li>
+      <li><a href="https://wordnerd.co/cluewords/" target="_blank" rel="noopener noreferrer">Cluewords</a></li>
+      <li><a href="https://crosswordle.vercel.app/?daily=1" target="_blank" rel="noopener noreferrer">Crosswordle</a><span class="note">Sudoku meets Wordle</span></li>
+      <li><a href="https://www.dailygogen.com/en" target="_blank" rel="noopener noreferrer">Daily Gogen</a></li>
+      <li><a href="https://foximax.com/" target="_blank" rel="noopener noreferrer">FoxiMax</a><span class="note">Word puzzle</span></li>
+      <li><a href="https://playfreestyle.co/" target="_blank" rel="noopener noreferrer">Freestyle</a><span class="note">Daily rhyming word game</span></li>
+      <li><a href="https://fibble.xyz/" target="_blank" rel="noopener noreferrer">Fibble</a></li>
+      <li><a href="https://huewords.snellman.net/" target="_blank" rel="noopener noreferrer">Huewords</a><span class="note">Word game with logical deduction</span></li>
+      <li><a href="https://plausiblegame.com/en" target="_blank" rel="noopener noreferrer">Plausible</a><span class="note">The dictionary game</span></li>
+      <li><a href="https://playscramble.vercel.app/?daily=1" target="_blank" rel="noopener noreferrer">Scramble</a><span class="note">Word game inspired by Boggle</span></li>
+      <li><a href="https://www.stackle.fun/" target="_blank" rel="noopener noreferrer">Stackle</a><span class="note">Daily word stacking game</span></li>
+      <li><a href="https://lazyguyy.github.io/survivle/" target="_blank" rel="noopener noreferrer">Survivle</a><span class="note">Wordle, except you try to avoid the secret word</span></li>
+      <li><a href="https://wrodeo.com/" target="_blank" rel="noopener noreferrer">Wrodeo</a></li>
+    </ul>
+  </section>
+
+  <footer>Made for quick access. Links open in a new tab.</footer>
+</main>
+</body>
+</html>
