@@ -13,10 +13,6 @@ https://wolfe88.github.io/monkeygg2.github.io/ Flash games. Click "click here if
 
 https://wolfe88.github.io/radioaxar/  — Worldwide radio. Use the check stations button to filter working ones.
 
-https://wolfe88.github.io/pokeclicker/ — Pokemon clicker/idle game which is awesome. Save it at the settings by copying the save txt and paste it to somewhere. Later you can import the save using the same text at the opening screen. just click import and paste the save text into the box and then import it.
-
-https://ihtasham42.github.io/progress-knight/ — Best idle game ever. 
-
 https://dp2702.github.io/worldQuiz/ — World countries quiz.
 
 https://www.borjamorales.com/3d-piano-player/ — piano with keyboard controls and 3d. it's cool.
